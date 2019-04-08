@@ -36,5 +36,5 @@ Bot 目前不支持重复进行签到/签退操作。在 agents 列表中，已�
 
 ![放弃操作示例](https://i.imgur.com/fOACDuv.png)
 
-## 接下来...
+## 接下来……
 签退开始的时候，是时候向大家 [公开 IFS 排名了](https://github.com/Astrian/IFS-RSVP-Bot/wiki/DataRankPublish)。

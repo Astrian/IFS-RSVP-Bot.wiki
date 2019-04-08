@@ -36,5 +36,5 @@ IFS RSVP Bot 的功能设计逻辑是这样的：用户预先导入 RSVP 至数�
 
 在相应的表格中，点击底部的「+」添加数据行。然后填入特工用户名和阵营即可。为了确保 bot 工作正常，在不了解 bot 工作原理的前提下，建议不要尝试更改新行的其他数据。
 
-## 接下来...
+## 接下来……
 万事俱备，只欠东风！确认 RSVP 信息无误后，工作人员就可以在现场使用 bot [进行签到和签退](https://github.com/Astrian/IFS-RSVP-Bot/wiki/CheckinAndCheckout)。

@@ -64,7 +64,7 @@
 
 接着，PoC 就可以尝试 `/start` 机器人，检查是否成功被机器人读取身份了。
 
-## 接下来...
+## 接下来……
 到这里，你的 bot 程序已经可以正常工作。不过，为了让它认识已经 RSVP 的特工，我们需要进行 [数据导入](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ImportRsvpData) 操作。
 
 ## 注释
