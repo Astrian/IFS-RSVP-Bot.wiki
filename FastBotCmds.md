@@ -10,6 +10,18 @@ Telegram 提供一个非常方便的「指令快捷方式」功能。只要设�
 ## 有效的指令
 根据版本不同，可用的指令也有所不同。你可以根据版本和实际情况，调整相关指令。
 
+### v0.3.1
+有关此版本的更多信息，请 [点击这里](https://github.com/Astrian/IFS-RSVP-Bot/releases/tag/v0.3.1)。
+
+```
+start - 我能否使用这个 bot？
+importrsvp - 导入 RSVP 数据
+checkin - 进行签到
+checkout - 进行签退
+cancelaprec - 取消 AP 输入状态
+help - 寻求帮助
+```
+
 ### v0.3.0
 有关此版本的更多信息，请 [点击这里](https://github.com/Astrian/IFS-RSVP-Bot/releases/tag/v0.3.0)。
 
