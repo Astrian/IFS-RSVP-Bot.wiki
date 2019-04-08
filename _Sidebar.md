@@ -1,0 +1,3 @@
+# 手把手教你用
+- [快速部署](https://github.com/Astrian/IFS-RSVP-Bot/wiki/QuickDeployGuide)
+- [导入数据](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ImportRsvpData)
