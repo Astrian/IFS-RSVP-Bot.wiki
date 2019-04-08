@@ -2,3 +2,4 @@
 - [快速部署](https://github.com/Astrian/IFS-RSVP-Bot/wiki/QuickDeployGuide)
 - [导入数据](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ImportRsvpData)
 - [签到与签退](https://github.com/Astrian/IFS-RSVP-Bot/wiki/CheckinAndCheckout)
+- [公开数据和进行排名](https://github.com/Astrian/IFS-RSVP-Bot/wiki/DataRankPublish)
