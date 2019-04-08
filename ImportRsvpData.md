@@ -27,7 +27,7 @@ IFS RSVP Bot 的功能设计逻辑是这样的：用户预先导入 RSVP 至数�
 
 ![通过 bot 导入名单及确认信息](https://i.imgur.com/pxbNXrI.png)
 
-请注意，bot 已经自动排除已在 Airtable 中的特工名单（无论这位 agent 的阵营是否与你的负责阵营相同）。
+请注意，bot 已经自动排除已在对应表格中的特工名单（无论这位 agent 的阵营是否与你的负责阵营相同）。
 
 同时，bot 不支持修改或删除错误的 RSVP 信息。如果需要进行 RSVP 信息更新，请手动到 Airtable 进行修改。
 

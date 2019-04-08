@@ -17,7 +17,7 @@
 
 ![复制 Base](https://i.imgur.com/puxE12J.png)
 
-进入你刚才复制的 Base 中。给表格改个名字，改成 IFS 所在地区的名字。如果你所在城市有多场 IFS，那么可以选择「Duplicate table」，并用相同方式，为新表改名为另一个地区的名字。
+进入你刚才复制的 Base 中。给表格改个名字，改成 IFS 所在地区的名字。如果你所在城市有多场 IFS，请参阅 [这篇指南](https://github.com/Astrian/IFS-RSVP-Bot/wiki/MultipleIfs)。
 
 ![改名字](https://i.imgur.com/lxpozq6.png)
 
