@@ -35,5 +35,5 @@
 
 另外，如果你在表中选择隐藏部分字段（hide fields），或是使用过滤器（fliters）过滤部分数据，那么通常在公开链接中，隐藏的字段及被过滤的数据都不会被展示。但通过公开链接访问的用户，也可以在此基础上自由调整过滤器和排序工具，对数据进行显示优化。
 
-## 接下来...
-想要快速给 FevGames 和 Niantic 反馈数据，得学学如何导出才行！
+## 接下来……
+想要快速给 FevGames 和 Niantic 反馈数据，得学学 [如何导出数据](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ExportData) 才行！
