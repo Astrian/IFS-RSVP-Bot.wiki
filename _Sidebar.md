@@ -3,3 +3,4 @@
 - [导入数据](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ImportRsvpData)
 - [签到与签退](https://github.com/Astrian/IFS-RSVP-Bot/wiki/CheckinAndCheckout)
 - [公开数据和进行排名](https://github.com/Astrian/IFS-RSVP-Bot/wiki/DataRankPublish)
+- [导出数据并提交](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ExportData)
