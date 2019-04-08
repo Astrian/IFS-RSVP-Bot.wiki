@@ -9,3 +9,4 @@
 - [版本更新方法](https://github.com/Astrian/IFS-RSVP-Bot/wiki/VersionUpdate)
 - [「一城多 IFS」处理方法](https://github.com/Astrian/IFS-RSVP-Bot/wiki/MultipleIfs)
 - [新一轮 IFS 配置指南](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ModifyConfigWithNewIfs)
+- [配置指令快捷方式](https://github.com/Astrian/IFS-RSVP-Bot/wiki/FastBotCmds)
