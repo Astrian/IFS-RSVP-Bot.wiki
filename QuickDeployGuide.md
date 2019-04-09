@@ -7,9 +7,7 @@
 
 你需要一个 Airtable 帐户（如果没有，[点击这里注册](https://airtable.com/invite/r/TCqAJZhy)）。
 
-访问 [示例库](https://airtable.com/invite/l?inviteId=invEcZo1OVXydaBVD&inviteToken=bf706c7b82ee337ca4162ca35abe0105583f0b5e4419515ef841bf4ea8e65311)，
-
-在 Bases 中，点击「Add a workspace」来新建一个工作空间，你可以任意定名你的工作空间。
+访问 [示例库](https://airtable.com/invite/l?inviteId=invEcZo1OVXydaBVD&inviteToken=bf706c7b82ee337ca4162ca35abe0105583f0b5e4419515ef841bf4ea8e65311)，在 Bases 中，点击「Add a workspace」来新建一个工作空间，你可以任意定名你的工作空间。
 
 ![新工作空间示例](https://i.imgur.com/VjKJ0et.png)
 

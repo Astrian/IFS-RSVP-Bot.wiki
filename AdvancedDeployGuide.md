@@ -11,7 +11,11 @@
 
 在开始之前，请确保你的 VPS 已经安装 Node.js 环境和 Git 程序。同时，你需要拥有一个域名，并有相关的 HTTP 服务器程序（比如 Nginx 或是 Apache）。
 
-直接使用 `git clone https://github.com/Astrian/IFS-RSVP-Bot` 指令下载代码，然后使用 `npm install` 来安装依赖。如果你 fork 并修改了代码，请将后面的地址改为 fork 后的 repo 地址。
+1. 使用 `git clone https://github.com/Astrian/IFS-RSVP-Bot` 指令下载（克隆）代码
+2. 使用 `npm install` 来安装依赖
+3. 使用 `node app.js` 或 `pm2 start app.js`（若你安装了 pm2）来启动 bot 程序
+
+注意，如果你 fork 并修改了代码，在第一步时，请将后面的地址改为 fork 后的 repo 地址。
 
 配置环境变量。你需要配置这些变量：
 

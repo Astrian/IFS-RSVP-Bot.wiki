@@ -14,3 +14,4 @@
 # 高手请进
 - [高级部署指南](https://github.com/Astrian/IFS-RSVP-Bot/wiki/AdvancedDeployGuide)
 - [代码修改指南](https://github.com/Astrian/IFS-RSVP-Bot/wiki/ModifyCode)
+- [部署旧版代码](https://github.com/Astrian/IFS-RSVP-Bot/wiki/OldVersion)
