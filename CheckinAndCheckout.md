@@ -39,7 +39,7 @@ Bot 目前不支持重复进行签到/签退操作。在 agents 列表中，已�
 ### AP 增长值不足
 > 该功能自 [0.3.2 版本](https://github.com/Astrian/IFS-RSVP-Bot/releases/tag/v0.3.2) 开始提供。
 
-[根据 FavGames 在 2019 年 5 月发布的新 First Saturday 规则](https://web.archive.org/web/20190517023812/https://fevgames.net/ingressfs/agent-reqs/)，特工需要在活动期间获取至少 5000 AP，才能获得 First Saturday 牌子和额外 AP 奖励。
+[根据 FavGames 在 2019 年 5 月发布的新 First Saturday 规则](https://web.archive.org/web/20190517023812/https://fevgames.net/ingressfs/agent-reqs/)，特工需要在活动期间获取至少 5000 AP，才能获得 First Saturday 成就徽章和额外 AP 奖励。
 
 Bot 会在特工签退时检查该特工在签到与签退 AP 值差额。如果 AP 增长值小于 5000，系统将会拒绝为该特工签退。接下来系统将会保持对该特工的签退状态，你可以检查是否是因为误操作而导致的 AP 输入错误。
 
