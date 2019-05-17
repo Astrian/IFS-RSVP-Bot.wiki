@@ -29,4 +29,6 @@
 
 如果你不知道以上环境变量该如何填写，请参照 [快速部署指南](https://github.com/Astrian/IFS-RSVP-Bot/wiki/QuickDeployGuide) 中的说明，这里不再赘述。
 
-在 HTTP 服务器程序中，配置指向 `127.0.0.1:<env.PORT>` 的路由。记得配置 HTTPS 证书，建议使用 [Certbot](https://certbot.org)。
+在 HTTP 服务器程序中，配置指向 `127.0.0.1:<env.PORT>` 的反向代理。
+
+记得配置 SSL 证书和 HTTPS 相关设置，因为 Telegram 要求 bot 服务器必须使用 HTTPS 才能发送指令。建议使用 [Certbot](https://certbot.org)。
