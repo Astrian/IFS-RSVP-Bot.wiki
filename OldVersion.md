@@ -7,4 +7,4 @@
 
 你也可以通过下载旧版本代码压缩包的方式，进行旧版本部署。在 [Releases](https://github.com/Astrian/IFS-RSVP-Bot/releases) 页面可直接下载由 GitHub 打包的，所有版本的代码压缩包。
 
-另外，如果使用旧版本，你有可能需要使用旧版的 base 结构。加入 [最新版示例库](https://airtable.com/invite/l?inviteId=invEcZo1OVXydaBVD&inviteToken=bf706c7b82ee337ca4162ca35abe0105583f0b5e4419515ef841bf4ea8e65311) 后，在你的 Airtable 主页就可以找到旧版的示例库。示例库的名称中会标清该库结构适用于哪一个版本的 bot。
+另外，如果使用旧版本，你有可能需要使用旧版的 base 结构。[从这里](https://airtable.com/invite/l?inviteId=inv61JtROyXz3yLfa&inviteToken=d27558b20f20a5f78c5768cbd11a914e41e21faf3e7916fd4ab569f17f2778f5) 可以找到旧版的示例库。示例库的名称中会标清该库结构适用于哪一个版本的 bot。
