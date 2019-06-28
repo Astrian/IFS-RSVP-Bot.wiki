@@ -1,1 +1,0 @@
-[![机器人更新频道](https://img.shields.io/badge/Channel-%40ifsrsvpbot-blue.svg?logo=telegram)](https://t.me/ifsrsvpbot) [![机器人反馈群](https://img.shields.io/badge/Group-Click_to_join-blue.svg?logo=telegram)](https://t.me/joinchat/A0P0mxHipaEeJ-4vzKgTuQ)
